@@ -15,8 +15,8 @@ rewards, a TypeScript SDK with libp2p discovery, and an end-to-end local demo. F
   n=100). It does not hold for per-job onchain escrow (28.5%).
 - AntSeed now ships model fingerprint audits (KBF) and a wash-trading registry. "AntSeed has no model
   attestation" is out of date. MeshProof's difference is stake bonded to a declared model hash.
-- x402 `batch-settlement` (audited) already does deposit-backed vouchers with batched claims. It is the
-  interop target and the reference to diff against.
+- x402 `batch-settlement` (its repo publishes audit reports; their scope was not reviewed here) already does
+  deposit-backed vouchers with batched claims. It is the interop target and the reference to diff against.
 - `@libp2p/quic` does not exist; the QUIC transport is `@chainsafe/libp2p-quic`.
 
 Start here:
