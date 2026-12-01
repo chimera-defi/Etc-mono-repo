@@ -4,6 +4,21 @@ MeshProof is a spec-first idea pack for a superior, faster-scaling fork of the A
 
 This pack designs improvements over the original AntSeed architecture, targeting higher throughput, lower latency discovery, richer incentive alignment, and broader model-provider surface area.
 
+## Build status (2026-12-01)
+
+A first MVP is built in a separate private repo, `chimera-defi/mesh-proof`, on a local anvil chain only
+(no testnet or mainnet deploys, no keys). It covers Foundry contracts for the registry, payment channels and
+rewards, a TypeScript SDK with libp2p discovery, and an end-to-end local demo. Findings that update this pack:
+
+- The contract prefix is `Mesh`, not `Viem`, to avoid confusion with the `viem` library. `MESH` is still a placeholder ticker.
+- A8 (batch claim < 20% of single claims) holds for signed per-job vouchers with sequential nonces (16.5%,
+  n=100). It does not hold for per-job onchain escrow (28.5%).
+- AntSeed now ships model fingerprint audits (KBF) and a wash-trading registry. "AntSeed has no model
+  attestation" is out of date. MeshProof's difference is stake bonded to a declared model hash.
+- x402 `batch-settlement` (audited) already does deposit-backed vouchers with batched claims. It is the
+  interop target and the reference to diff against.
+- `@libp2p/quic` does not exist; the QUIC transport is `@chainsafe/libp2p-quic`.
+
 Start here:
 - [README_REVIEW_GUIDE.md](./README_REVIEW_GUIDE.md)
 - [EXECUTIVE_SUMMARY.md](./EXECUTIVE_SUMMARY.md)
