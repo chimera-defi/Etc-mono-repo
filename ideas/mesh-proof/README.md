@@ -16,12 +16,14 @@ rewards, a TypeScript SDK with libp2p discovery, and an end-to-end local demo. F
   (31.03%) or for vouchers with random nonces (41.70%).
 - Slashing evidence (Q2) is built for the MVP: a provider-signed EIP-712 inference receipt plus a k-of-n committee
   incident verdict. It proves the committee's verdict, not misconduct itself; the mismatch policy stays offchain.
-- x402 interop: an SDK adapter for x402 v2 HTTP headers with a MeshProof-specific `mesh-voucher` scheme settled by
-  the MeshProof channel contract. Provider HTTP integration, x402 `upto` and a web-buyer gateway are not built.
+- x402 interop: x402 v2 HTTP headers with a MeshProof-specific `mesh-voucher` scheme settled by the MeshProof
+  channel contract. A local provider HTTP endpoint and buyer client are built and tested on Anvil; admission
+  state is in memory, single process. x402 `upto` and a web-buyer gateway are not built.
 - AntSeed now ships model fingerprint audits (KBF) and a wash-trading registry. "AntSeed has no model
   attestation" is out of date. MeshProof's difference is stake bonded to a declared model hash.
-- x402 `batch-settlement` (its repo publishes audit reports; their scope was not reviewed here) already does
-  deposit-backed vouchers with batched claims. It is the interop target and the reference to diff against.
+- x402 `batch-settlement` already does deposit-backed vouchers with batched claims. MeshProof's channel contract
+  was compared against it and its three Cantina reports (Feb, Mar, May 2026) by issue class, not audited.
+  Before any deploy: bound the withdrawal delay, decide on USDC blacklist lockup, and test the withdrawal race.
 - `@libp2p/quic` does not exist; the QUIC transport is `@chainsafe/libp2p-quic`.
 
 Start here:
