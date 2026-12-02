@@ -24,7 +24,10 @@ rewards, a TypeScript SDK with libp2p discovery, and an end-to-end local demo. F
 - x402 `batch-settlement` already does deposit-backed vouchers with batched claims. MeshProof's channel contract
   was compared by issue class (not audited) against it and the x402 Cantina reports (Feb and Mar 2026 on the
   Permit2 proxies, May 2026 on batch settlement).
-  Before any deploy: bound the withdrawal delay, decide on USDC blacklist lockup, and test the withdrawal race.
+  Pre-deploy items fixed on 2026-12-02 (mesh-proof PR #3): the withdrawal delay is bounded to 15 min to 30 days,
+  `withdrawTo` lets a USDC-blacklisted account exit to another address, and an SDK watcher flushes vouchers on a
+  withdrawal request; the withdrawal race is tested on Anvil (`sdk/test/withdrawals.test.ts`). The contracts are
+  still unaudited.
 - `@libp2p/quic` does not exist; the QUIC transport is `@chainsafe/libp2p-quic`.
 
 Start here:
