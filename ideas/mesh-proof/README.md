@@ -16,8 +16,8 @@ rewards, a TypeScript SDK with libp2p discovery, and an end-to-end local demo. F
   (31.03%) or for vouchers with random nonces (41.70%).
 - Slashing evidence (Q2) is built for the MVP: a provider-signed EIP-712 inference receipt plus a k-of-n committee
   incident verdict. It proves the committee's verdict, not misconduct itself; the mismatch policy stays offchain.
-- x402 interop: providers can speak x402 v2 HTTP with their own `mesh-voucher` scheme settled by the MeshProof
-  channel contract. x402 `upto` and a web-buyer gateway are not built.
+- x402 interop: an SDK adapter for x402 v2 HTTP headers with a MeshProof-specific `mesh-voucher` scheme settled by
+  the MeshProof channel contract. Provider HTTP integration, x402 `upto` and a web-buyer gateway are not built.
 - AntSeed now ships model fingerprint audits (KBF) and a wash-trading registry. "AntSeed has no model
   attestation" is out of date. MeshProof's difference is stake bonded to a declared model hash.
 - x402 `batch-settlement` (its repo publishes audit reports; their scope was not reviewed here) already does
