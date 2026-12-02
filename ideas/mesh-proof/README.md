@@ -26,7 +26,8 @@ rewards, a TypeScript SDK with libp2p discovery, and an end-to-end local demo. F
   Permit2 proxies, May 2026 on batch settlement).
   Pre-deploy items fixed on 2026-12-02 (mesh-proof PR #3): the withdrawal delay is bounded to 15 min to 30 days,
   `withdrawTo` lets a USDC-blacklisted account exit to another address, and an SDK watcher flushes vouchers on a
-  withdrawal request. The contracts are still unaudited.
+  withdrawal request; the withdrawal race is tested on Anvil (`sdk/test/withdrawals.test.ts`). The contracts are
+  still unaudited.
 - `@libp2p/quic` does not exist; the QUIC transport is `@chainsafe/libp2p-quic`.
 
 Start here:
