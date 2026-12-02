@@ -12,8 +12,8 @@ rewards, a TypeScript SDK with libp2p discovery, and an end-to-end local demo. F
 
 - The contract prefix is `Mesh`, not `Viem`, to avoid confusion with the `viem` library. `MESH` is still a placeholder ticker.
 - A8 (batch claim < 20% of single claims), measured from local Anvil transaction receipts (n=100, 2026-12-02):
-  holds for signed per-job vouchers with sequential nonces (18.51%); does not hold for per-job onchain escrow
-  (31.03%) or for vouchers with random nonces (41.70%).
+  holds for signed per-job vouchers with sequential nonces (18.52%); does not hold for per-job onchain escrow
+  (30.95%) or for vouchers with random nonces (41.72%).
 - Slashing evidence (Q2) is built for the MVP: a provider-signed EIP-712 inference receipt plus a k-of-n committee
   incident verdict. It proves the committee's verdict, not misconduct itself; the mismatch policy stays offchain.
 - x402 interop: x402 v2 HTTP headers with a MeshProof-specific `mesh-voucher` scheme settled by the MeshProof
