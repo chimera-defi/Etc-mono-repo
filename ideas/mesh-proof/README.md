@@ -4,21 +4,22 @@ MeshProof is a spec-first idea pack for a superior, faster-scaling fork of the A
 
 This pack designs improvements over the original AntSeed architecture, targeting higher throughput, lower latency discovery, richer incentive alignment, and broader model-provider surface area.
 
-## Build status (2026-12-02)
+## Build status (2026-12-04)
 
 A first MVP is built in a separate private repo, `chimera-defi/mesh-proof`, on a local anvil chain only
 (no testnet or mainnet deploys, no keys). It covers Foundry contracts for the registry, payment channels and
-rewards, a TypeScript SDK with libp2p discovery, and an end-to-end local demo. Findings that update this pack:
+rewards, a TypeScript SDK with libp2p discovery, an OpenAI-compatible gateway with a demo website, and an
+end-to-end local demo. Findings that update this pack:
 
 - The contract prefix is `Mesh`, not `Viem`, to avoid confusion with the `viem` library. `MESH` is still a placeholder ticker.
-- A8 (batch claim < 20% of single claims), measured from local Anvil transaction receipts (n=100, 2026-12-02):
-  holds for signed per-job vouchers with sequential nonces (18.52%); does not hold for per-job onchain escrow
-  (30.95%) or for vouchers with random nonces (41.72%).
+- A8 (batch claim < 20% of single claims), measured from local Anvil transaction receipts (n=100, 2026-12-04):
+  holds for signed per-job vouchers with sequential nonces (19.56%); does not hold for per-job onchain escrow
+  (30.96%) or for vouchers with random nonces (42.05%).
 - Slashing evidence (Q2) is built for the MVP: a provider-signed EIP-712 inference receipt plus a k-of-n committee
   incident verdict. It proves the committee's verdict, not misconduct itself; the mismatch policy stays offchain.
 - x402 interop: x402 v2 HTTP headers with a MeshProof-specific `mesh-voucher` scheme settled by the MeshProof
-  channel contract. A local provider HTTP endpoint and buyer client are built and tested on Anvil; admission
-  state is in memory, single process. x402 `upto` and a web-buyer gateway are not built.
+  channel contract. A local provider HTTP endpoint, a buyer client and a web-buyer gateway are built and tested
+  on Anvil. Not built: x402 `upto` and per-token pricing (providers charge a flat price per request).
 - AntSeed now ships model fingerprint audits (KBF) and a wash-trading registry. "AntSeed has no model
   attestation" is out of date. MeshProof's difference is stake bonded to a declared model hash.
 - x402 `batch-settlement` already does deposit-backed vouchers with batched claims. MeshProof's channel contract
