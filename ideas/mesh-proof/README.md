@@ -12,7 +12,7 @@ rewards, a TypeScript SDK with libp2p discovery, an OpenAI-compatible gateway wi
 end-to-end local demo. Findings that update this pack:
 
 - The contract prefix is `Mesh`, not `Viem`, to avoid confusion with the `viem` library. `MESH` is still a placeholder ticker.
-- A8 (batch claim < 20% of single claims), measured from local Anvil transaction receipts (n=100, 2026-12-04):
+- A8 (batch claim < 20% of single claims), measured from local Anvil transaction receipts (n=100, 2026-12-03):
   holds for signed per-job vouchers with sequential nonces (19.56%); does not hold for per-job onchain escrow
   (30.96%) or for vouchers with random nonces (42.05%).
 - Slashing evidence (Q2) is built for the MVP: a provider-signed EIP-712 inference receipt plus a k-of-n committee
