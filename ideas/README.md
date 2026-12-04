@@ -4,6 +4,15 @@ High-level ideas and concepts for future exploration and implementation.
 
 Related persistent memory snapshots: [`../ai_memory/`](../ai_memory/README.md)
 
+## Crypto Project Ideas
+
+- [Monolith / SwanDAO](./monolith-swan-airdrop/README.md) — research intake on stablecoin launch incentives, cohort design, and deposit retention.
+- [YieldBasis Stablecoin Derivatives](./yieldbasis-stablecoin-derivatives/README.md) — structured stablecoin vaults and veYB incentives.
+- [MeshProof (AntSeed fork)](./mesh-proof/README.md) — decentralized AI inference with on-chain settlement.
+- [AgentRadar](./agentradar/SPEC.md) — ERC-8004 agent credit and reputation.
+- [Mega-ETH liquid staking concept](./mega-eth-liquid-staking-startup.md) and [architecture](./mega-eth-staking-tech-architecture.md) — two notes for one staking concept.
+- [Automated Trading System](./automated-trading-system/) — cross-asset research and order management, including crypto and prediction markets.
+
 ## Framework Reassessment
 
 Recent extraction/build work on SpecPath and Intelligence Exchange showed that the framework was directionally strong but overweight on document count and underweight on the actual product surface.
