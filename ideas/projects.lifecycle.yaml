@@ -1,5 +1,5 @@
 schema_version: 1
-updated_at: "2026-05-06"
+updated_at: "2026-12-04"
 projects:
   - slug: collab-markdown-spec-studio
     title: SpecForge (Collaborative Spec Studio)
@@ -110,3 +110,12 @@ projects:
     idea_path: ideas/server-management-agent
     last_updated: "2026-04-26"
     note: Concept/spec phase for AI ops managed service.
+
+  - slug: monolith-swan-airdrop
+    title: Monolith / SwanDAO Airdrop and Stablecoin Launch
+    status: idea
+    owner: chimera-defi
+    idea_path: ideas/monolith-swan-airdrop
+    tracking_ref: ideas/monolith-swan-airdrop/README.md
+    last_updated: "2026-12-04"
+    note: Research intake on stablecoin launch incentives and retention. Qualification closed, claims open for eligible addresses only.
