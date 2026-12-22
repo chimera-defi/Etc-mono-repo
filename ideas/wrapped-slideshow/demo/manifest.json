@@ -1,0 +1,9 @@
+{
+ "helpers": [],
+ "images": {},
+ "cycles": {},
+ "clips": {},
+ "libs": [
+  "lib/wrapped.js"
+ ]
+}

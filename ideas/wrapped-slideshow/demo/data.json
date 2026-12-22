@@ -1,0 +1,332 @@
+{
+ "meta": {
+  "brand": "SEALDROP",
+  "edition": "WRAPPED",
+  "year": 2026,
+  "theme": "Your year in little journeys",
+  "fictional": true,
+  "note": "Fictional demo. Every number, name, object and picture is invented and drawn in code."
+ },
+ "format": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "duration": 24
+ },
+ "music": {
+  "bpm": 120,
+  "beat": 0.5,
+  "beatsPerBar": 4,
+  "totalBeats": 48,
+  "key": "C major",
+  "seed": 1222,
+  "chords": [
+   "C",
+   "G",
+   "Am",
+   "F",
+   "C",
+   "G",
+   "Am",
+   "F",
+   "C",
+   "G",
+   "Am",
+   "F",
+   "C",
+   "G",
+   "Am",
+   "F",
+   "C",
+   "G",
+   "Am",
+   "F",
+   "C",
+   "G",
+   "C",
+   "C"
+  ]
+ },
+ "palettes": {
+  "paper": {
+   "bg": "#F2E8D5",
+   "ink": "#1D1915",
+   "cream": "#FFF9EC",
+   "accent": "#E0442E",
+   "accent2": "#2B7C76",
+   "pop": "#F4B63F",
+   "shade": "#D8C9AD"
+  },
+  "cobalt": {
+   "bg": "#2447E0",
+   "ink": "#FBF4E4",
+   "cream": "#FFF9EC",
+   "accent": "#FFD447",
+   "accent2": "#FF6B57",
+   "pop": "#7DF9D4",
+   "shade": "#1633B0"
+  },
+  "tangerine": {
+   "bg": "#F25C2A",
+   "ink": "#1B130F",
+   "cream": "#FFF6E5",
+   "accent": "#FFE45C",
+   "accent2": "#1D2E7A",
+   "pop": "#FF9B7A",
+   "shade": "#C84217"
+  },
+  "moss": {
+   "bg": "#0E4B3C",
+   "ink": "#F6EEDC",
+   "cream": "#FFF9EC",
+   "accent": "#F7C948",
+   "accent2": "#FF6B57",
+   "pop": "#8FE3D1",
+   "shade": "#093528"
+  },
+  "sun": {
+   "bg": "#FFD23F",
+   "ink": "#1D1915",
+   "cream": "#FFF6E5",
+   "accent": "#E0442E",
+   "accent2": "#2447E0",
+   "pop": "#2B7C76",
+   "shade": "#D9A91F"
+  },
+  "lilac": {
+   "bg": "#D9C7F5",
+   "ink": "#201638",
+   "cream": "#FFF9F2",
+   "accent": "#FF4E8E",
+   "accent2": "#FFE66D",
+   "pop": "#2447E0",
+   "shade": "#B7A3DC"
+  },
+  "plum": {
+   "bg": "#3B1D5A",
+   "ink": "#FFF5E1",
+   "cream": "#FFF9EC",
+   "accent": "#FF7AC6",
+   "accent2": "#7DF9D4",
+   "pop": "#FFD447",
+   "shade": "#29133F"
+  },
+  "share": {
+   "bg": "#12100E",
+   "ink": "#1D1915",
+   "cream": "#F5ECD8",
+   "accent": "#E0442E",
+   "accent2": "#2B7C76",
+   "pop": "#F4B63F",
+   "blue": "#2447E0",
+   "shade": "#D8C9AD"
+  }
+ },
+ "slides": [
+  {
+   "id": "cover",
+   "kind": "cover",
+   "start": 0,
+   "end": 3,
+   "beat": 0,
+   "palette": "paper",
+   "eyebrow": "SEALDROP PRESENTS",
+   "title": "WRAPPED",
+   "year": "2026",
+   "tagline": [
+    "YOUR YEAR IN",
+    "LITTLE JOURNEYS"
+   ],
+   "stampTop": "12 COUNTRIES",
+   "stampBottom": "84 PICTURES",
+   "footer": "FICTIONAL DEMO / DRAWN IN CODE",
+   "routeLabel": "HOME -> EVERYWHERE",
+   "image": null
+  },
+  {
+   "id": "countries",
+   "kind": "countries",
+   "start": 3,
+   "end": 6,
+   "beat": 6,
+   "palette": "cobalt",
+   "eyebrow": "PASSPORT CHECK",
+   "value": 12,
+   "label": "COUNTRIES",
+   "sub": "ONE VERY FULL PASSPORT",
+   "pill": "3 NEW THIS YEAR",
+   "codes": [
+    "PT",
+    "JP",
+    "IS",
+    "MX",
+    "MA",
+    "VN",
+    "NO",
+    "CR",
+    "GE",
+    "PE",
+    "KE",
+    "NZ"
+   ]
+  },
+  {
+   "id": "km",
+   "kind": "km",
+   "start": 6,
+   "end": 9,
+   "beat": 12,
+   "palette": "tangerine",
+   "eyebrow": "DISTANCE LOGGED",
+   "value": 18420,
+   "label": "KILOMETRES",
+   "sub": [
+    "ALMOST HALFWAY",
+    "AROUND THE WORLD"
+   ],
+   "pill": "LONGEST HOP 9,240 KM",
+   "startLabel": "HOME",
+   "endLabel": "BACK AGAIN"
+  },
+  {
+   "id": "objects",
+   "kind": "objects",
+   "start": 9,
+   "end": 12,
+   "beat": 18,
+   "palette": "moss",
+   "eyebrow": "THE CAMERA ROLL",
+   "value": 84,
+   "label": "PICTURES SENT",
+   "sub": "PRIVATE LINKS, ONE PERSON AT A TIME",
+   "pill": "EVERY ONE SEALED",
+   "items": [
+    "mug",
+    "stamp",
+    "key",
+    "shell",
+    "bottle",
+    "ticket",
+    "pin",
+    "camera",
+    "postcard",
+    "bell",
+    "cap",
+    "star"
+   ],
+   "images": []
+  },
+  {
+   "id": "topdrop",
+   "kind": "topdrop",
+   "start": 12,
+   "end": 15,
+   "beat": 24,
+   "palette": "sun",
+   "eyebrow": "YOUR STAR STOP",
+   "title": [
+    "LISBON"
+   ],
+   "sub": "THEY OPENED IT 9 TIMES",
+   "badge": "NO. 1 STOP",
+   "image": null,
+   "caption": "the mug you kept refilling"
+  },
+  {
+   "id": "month",
+   "kind": "month",
+   "start": 15,
+   "end": 18,
+   "beat": 30,
+   "palette": "lilac",
+   "eyebrow": "BIGGEST MONTH",
+   "title": "OCTOBER",
+   "sub": "3 TRIPS / 21 PICTURES",
+   "pill": "16 OF 31 DAYS AWAY",
+   "month": "OCT",
+   "year": "2026",
+   "days": 31,
+   "firstWeekday": 3,
+   "tripDays": [
+    [
+     3,
+     7
+    ],
+    [
+     12,
+     19
+    ],
+    [
+     24,
+     26
+    ]
+   ],
+   "tripColors": [
+    "accent2",
+    "accent",
+    "pop"
+   ]
+  },
+  {
+   "id": "word",
+   "kind": "word",
+   "start": 18,
+   "end": 21,
+   "beat": 36,
+   "palette": "plum",
+   "eyebrow": "YOUR WORD OF THE YEAR",
+   "word": "WANDER",
+   "sub": "YOU SAID \"ONE MORE STOP\" 47 TIMES",
+   "count": 47,
+   "ticker": [
+    "ONE MORE STOP",
+    "WANDER",
+    "GO AGAIN",
+    "JUST ONE MORE"
+   ],
+   "foot": "NO RESERVATIONS ABOUT IT"
+  },
+  {
+   "id": "share",
+   "kind": "share",
+   "start": 21,
+   "end": 24,
+   "beat": 42,
+   "palette": "share",
+   "eyebrow": "YOUR SHARE CARD",
+   "title": [
+    "MY YEAR",
+    "IN JOURNEYS"
+   ],
+   "brand": "SEALDROP WRAPPED",
+   "year": "2026",
+   "stats": [
+    {
+     "value": "12",
+     "label": "COUNTRIES",
+     "color": "blue"
+    },
+    {
+     "value": "18,420",
+     "label": "KM",
+     "color": "accent2"
+    },
+    {
+     "value": "84",
+     "label": "PICTURES",
+     "color": "pop"
+    },
+    {
+     "value": "WANDER",
+     "label": "WORD",
+     "color": "accent"
+    }
+   ],
+   "cta": "MAKE YOURS",
+   "url": "sealdrop.example/wrapped",
+   "qrLabel": "DEMO CODE",
+   "foot": "DEMO: EVERY NUMBER AND PICTURE IS MADE UP",
+   "image": null
+  }
+ ]
+}
