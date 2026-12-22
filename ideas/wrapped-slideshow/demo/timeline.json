@@ -1,0 +1,90 @@
+{
+ "fps": 30,
+ "w": 1080,
+ "h": 1920,
+ "duration": 24,
+ "cues": {
+  "cover": 0,
+  "countries": 3,
+  "km": 6,
+  "objects": 9,
+  "topdrop": 12,
+  "month": 15,
+  "word": 18,
+  "share": 21
+ },
+ "shots": [
+  {
+   "id": "cover",
+   "start": 0,
+   "end": 3,
+   "draw": "shots/wrapped.js",
+   "in": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "countries",
+   "start": 3,
+   "end": 6,
+   "draw": "shots/wrapped.js",
+   "in": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "km",
+   "start": 6,
+   "end": 9,
+   "draw": "shots/wrapped.js",
+   "in": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "objects",
+   "start": 9,
+   "end": 12,
+   "draw": "shots/wrapped.js",
+   "in": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "topdrop",
+   "start": 12,
+   "end": 15,
+   "draw": "shots/wrapped.js",
+   "in": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "month",
+   "start": 15,
+   "end": 18,
+   "draw": "shots/wrapped.js",
+   "in": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "word",
+   "start": 18,
+   "end": 21,
+   "draw": "shots/wrapped.js",
+   "in": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "share",
+   "start": 21,
+   "end": 24,
+   "draw": "shots/wrapped.js",
+   "in": {
+    "type": "cut"
+   }
+  }
+ ]
+}
