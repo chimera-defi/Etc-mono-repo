@@ -11,29 +11,11 @@ Primary repo-wide policies live in `.cursorrules` and `CLAUDE.md`, except the at
 - PR descriptions identify the human author, actual agent/model participants, original request, summary, changes, and verification.
 - Published history is not rewritten solely to repair older attribution; enforce this contract going forward.
 
-## Pi Kimi Subagent Recommendation
+## Codex Orchestration
 
 - Keep Codex as orchestrator for critical-path work (planning, integration, final validation).
-- Delegate independent side tasks to `pi-kimi-subagent` (exploration, checks, scoped drafting).
-- Default Takopi config should stay: `pi.provider="kimi-coding"` and `pi.model="k2p6"`.
-- If `pi-kimi-subagent` fails (auth/provider/runtime), fall back to built-in Codex `explorer`/`worker`.
-- Run `./scripts/tests/pi-kimi-subagent-smoke.sh` after toolchain upgrades.
-
-How-to: `docs/shared/PI_KIMI_SUBAGENTS.md`
 
 If a file's location is unknown, try `./skills/token-reduce/scripts/token-reduce-paths.sh topic words` before broad `find` or `rg`.
-
-<!-- kimi-delegate:begin -->
-## Kimi Delegate Routing
-
-- **For bounded side tasks (search/summarize/draft/review), use the skill wrapper.**
-  - `./skills/kimi-delegate/scripts/delegate.py --task "..."`
-  - Or, if `setup.sh` has been run: `kimi-delegate --task "..."`
-- **Always produce an envelope first** with `./skills/kimi-delegate/scripts/plan_prompt.py --task "..."`.
-- **Direct `pi --provider kimi-coding` calls bypass telemetry and fallback.** Route through the skill so savings, quality, and fallback behavior are tracked.
-- Keep delegation scoped and include acceptance criteria.
-- If Kimi fails, keep fallback enabled and inspect telemetry (`./skills/kimi-delegate/scripts/kimi_delegate_telemetry.py summary --days 14`).
-<!-- kimi-delegate:end -->
 
 <!-- devin-delegate:begin -->
 ## Devin Delegate Routing — MANDATORY

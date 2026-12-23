@@ -17,7 +17,6 @@
 - **Uncertain where info lives?** → Spawn Explore agent
 - **Pattern matching across codebase?** → Spawn Explore agent
 - **Glob returns >50 files?** → Hook warns, use sub-agent instead
-- For Takopi-origin work, prefer `pi-kimi-subagent` first (provider `kimi-coding`, model `k2p6`), and fall back to built-in sub-agents if Kimi fails.
 
 **Hooks enforce:** Read limits (300 lines), Grep content warnings, Glob explosion warnings
 
@@ -210,17 +209,6 @@ git status && git diff
 6. Test all interactive elements
 
 If a file's location is unknown, try `./skills/token-reduce/scripts/token-reduce-paths.sh topic words` before broad `find` or `rg`.
-
-<!-- kimi-delegate-claude:begin -->
-## Kimi Delegation (enforced)
-
-NEVER write `pi --provider kimi-coding`. Always use `kd --task "..."` instead.
-
-Wrong: `pi --provider kimi-coding "summarize this"`
-Right: `kd --task "summarize this"`
-
-The wrapper handles auth, timeouts, fallback, and telemetry automatically.
-<!-- kimi-delegate-claude:end -->
 
 <!-- devin-delegate-claude:begin -->
 ## Devin Delegation (enforced)
