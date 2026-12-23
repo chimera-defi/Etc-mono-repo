@@ -17,7 +17,6 @@
 - **Uncertain where info lives?** → Spawn Explore agent
 - **Pattern matching across codebase?** → Spawn Explore agent
 - **Glob returns >50 files?** → Hook warns, use sub-agent instead
-- For Takopi-origin work, prefer `pi-kimi-subagent` first (provider `kimi-coding`, model `k2p6`), and fall back to built-in sub-agents if Kimi fails.
 
 **Hooks enforce:** Read limits (300 lines), Grep content warnings, Glob explosion warnings
 
