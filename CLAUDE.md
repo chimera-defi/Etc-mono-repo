@@ -210,17 +210,6 @@ git status && git diff
 
 If a file's location is unknown, try `./skills/token-reduce/scripts/token-reduce-paths.sh topic words` before broad `find` or `rg`.
 
-<!-- kimi-delegate-claude:begin -->
-## Kimi Delegation (enforced)
-
-NEVER write `pi --provider kimi-coding`. Always use `kd --task "..."` instead.
-
-Wrong: `pi --provider kimi-coding "summarize this"`
-Right: `kd --task "summarize this"`
-
-The wrapper handles auth, timeouts, fallback, and telemetry automatically.
-<!-- kimi-delegate-claude:end -->
-
 <!-- devin-delegate-claude:begin -->
 ## Devin Delegation (enforced)
 
