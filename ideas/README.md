@@ -306,6 +306,17 @@ DeFi protocol concept for ERC-8004 agent credit with Ethos vouching + reverse-Ke
 
 ---
 
+## Bug Tracking and Review Tools (VoiceBug)
+
+**Concept**: A comparison of bug capture, AI code review, error monitoring and demo tools, plus VoiceBug: describe a bug out loud and get an issue with a screenshot, logs and steps to reproduce.
+
+**Status**: Research from December 2025; some prices rechecked 2026-12-23. No code.
+
+**Documentation**:
+- [Overview](./bug-tracking-review-tools/README.md)
+
+---
+
 ## Birthday Bot
 
 **Problem**: People frequently forget their friends' and family members' birthdays. Birthday data is scattered across Facebook, Instagram, Google Contacts, phone contacts, and calendar apps, with no unified way to manage, prioritize, and remember them.

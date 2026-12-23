@@ -111,6 +111,7 @@ Compliance-first launch ops CLI: plan → generate per-platform packs → option
 | Mobile AI Agent | Native app with camera, location, offline support | 💭 Concept |
 | Clawdbot Launchpad | Hosted Clawdbot/Moltbot on VPS or containers | 💭 Concept |
 | AgentRadar | ERC-8004 DeFi agent credit with Ethos vouching | 💭 Concept |
+| VoiceBug | Spoken bug reports with screenshot and logs; tool comparison in `ideas/bug-tracking-review-tools/` | 💭 Concept |
 
 ## Core Principles
 

@@ -119,3 +119,11 @@ projects:
     idea_path: ideas/agentic-usg-v2
     last_updated: "2026-12-23"
     note: Docs and one fixture. Written for ETHGlobal Cannes 2026, which ended April 5, 2026; needs a decision to continue or park.
+
+  - slug: bug-tracking-review-tools
+    title: Bug Tracking and Review Tools (VoiceBug)
+    status: idea
+    owner: chimera-defi
+    idea_path: ideas/bug-tracking-review-tools
+    last_updated: "2026-12-23"
+    note: Tool comparison from December 2025 with some prices rechecked, plus the VoiceBug concept. No code.
