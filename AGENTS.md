@@ -11,15 +11,9 @@ Primary repo-wide policies live in `.cursorrules` and `CLAUDE.md`, except the at
 - PR descriptions identify the human author, actual agent/model participants, original request, summary, changes, and verification.
 - Published history is not rewritten solely to repair older attribution; enforce this contract going forward.
 
-## Pi Kimi Subagent Recommendation
+## Codex Orchestration
 
 - Keep Codex as orchestrator for critical-path work (planning, integration, final validation).
-- Delegate independent side tasks to `pi-kimi-subagent` (exploration, checks, scoped drafting).
-- Default Takopi config should stay: `pi.provider="kimi-coding"` and `pi.model="k2p6"`.
-- If `pi-kimi-subagent` fails (auth/provider/runtime), fall back to built-in Codex `explorer`/`worker`.
-- Run `./scripts/tests/pi-kimi-subagent-smoke.sh` after toolchain upgrades.
-
-How-to: `docs/shared/PI_KIMI_SUBAGENTS.md`
 
 If a file's location is unknown, try `./skills/token-reduce/scripts/token-reduce-paths.sh topic words` before broad `find` or `rg`.
 
