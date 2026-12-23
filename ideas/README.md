@@ -8,6 +8,7 @@ Related persistent memory snapshots: [`../ai_memory/`](../ai_memory/README.md)
 
 - [Monolith / SwanDAO](./monolith-swan-airdrop/README.md) — research intake on stablecoin launch incentives, cohort design, and deposit retention.
 - [YieldBasis Stablecoin Derivatives](./yieldbasis-stablecoin-derivatives/README.md) — structured stablecoin vaults and veYB incentives.
+- [AgenticUSG](./agentic-usg-v2/README.md) — productive stablecoin with risk tranches and a human-approved agent; written for a hackathon that ended in April 2026.
 - [AgentRadar](./agentradar/SPEC.md) — ERC-8004 agent credit and reputation.
 - [Mega-ETH liquid staking concept](./mega-eth-liquid-staking-startup.md) and [architecture](./mega-eth-staking-tech-architecture.md) — two notes for one staking concept.
 - [Automated Trading System](./automated-trading-system/) — cross-asset research and order management, including crypto and prediction markets.
@@ -209,6 +210,17 @@ DeFi protocol concept for ERC-8004 agent credit with Ethos vouching + reverse-Ke
 - [Overview](./yieldbasis-stablecoin-derivatives/README.md)
 - [PRD](./yieldbasis-stablecoin-derivatives/PRD.md)
 - [Technical Spec](./yieldbasis-stablecoin-derivatives/SPEC.md)
+
+## AgenticUSG
+
+**Concept**: A stablecoin (`aUSG`) minted against yield-bearing collateral. An agent proposes moves between yield sources, a verified human approves the large ones, and senior, mezz and junior tranches trade yield against lock-up and first loss.
+
+**Status**: Idea only. The pack was written for ETHGlobal Cannes 2026, which ended April 5, 2026.
+
+**Documentation**:
+- [Overview](./agentic-usg-v2/README.md)
+- [PRD](./agentic-usg-v2/PRD.md)
+- [Technical Spec](./agentic-usg-v2/SPEC.md)
 
 ## SpecForge (Working Name): Collaborative Spec Workspace
 

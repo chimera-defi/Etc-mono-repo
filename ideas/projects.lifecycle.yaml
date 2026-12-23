@@ -1,5 +1,5 @@
 schema_version: 1
-updated_at: "2026-12-04"
+updated_at: "2026-12-23"
 projects:
   - slug: collab-markdown-spec-studio
     title: SpecForge (Collaborative Spec Studio)
@@ -111,3 +111,11 @@ projects:
     tracking_ref: ideas/monolith-swan-airdrop/README.md
     last_updated: "2026-12-04"
     note: Research intake on stablecoin launch incentives and retention. Qualification closed, claims open for eligible addresses only.
+
+  - slug: agentic-usg-v2
+    title: AgenticUSG
+    status: idea
+    owner: chimera-defi
+    idea_path: ideas/agentic-usg-v2
+    last_updated: "2026-12-23"
+    note: Docs and one fixture. Written for ETHGlobal Cannes 2026, which ended April 5, 2026; needs a decision to continue or park.
