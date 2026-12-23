@@ -47,6 +47,15 @@ Structured stable derivatives layered on top of YieldBasis Hybrid Vaults and veY
 
 **Status:** Early spec-ready; strong concept if it stays honest about cross-protocol fault domains.
 
+### AgenticUSG - 💭 Idea, Event Passed
+**Location:** `ideas/agentic-usg-v2/`
+
+Productive stablecoin minted against yield-bearing collateral, with risk tranches and an agent whose large actions need human approval.
+
+**Key docs:** `README.md`, `PRD.md`, `SPEC.md`, `STATE_MODEL.md`, `YIELD_SOURCE_NOTES.md`
+
+**Status:** Docs and one fixture; no code. Written for ETHGlobal Cannes 2026 (April 3 to 5, 2026), so the scope needs a new decision before any build.
+
 ### Voice Coding Assistant (Cadence) - 🧪 Prototype
 **Location:** `ideas/voice-coding-assistant/`
 
@@ -102,6 +111,7 @@ Compliance-first launch ops CLI: plan → generate per-platform packs → option
 | Mobile AI Agent | Native app with camera, location, offline support | 💭 Concept |
 | Clawdbot Launchpad | Hosted Clawdbot/Moltbot on VPS or containers | 💭 Concept |
 | AgentRadar | ERC-8004 DeFi agent credit with Ethos vouching | 💭 Concept |
+| VoiceBug | Spoken bug reports with screenshot and logs; tool comparison in `ideas/bug-tracking-review-tools/` | 💭 Concept |
 
 ## Core Principles
 

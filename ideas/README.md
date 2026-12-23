@@ -8,6 +8,7 @@ Related persistent memory snapshots: [`../ai_memory/`](../ai_memory/README.md)
 
 - [Monolith / SwanDAO](./monolith-swan-airdrop/README.md) — research intake on stablecoin launch incentives, cohort design, and deposit retention.
 - [YieldBasis Stablecoin Derivatives](./yieldbasis-stablecoin-derivatives/README.md) — structured stablecoin vaults and veYB incentives.
+- [AgenticUSG](./agentic-usg-v2/README.md) — productive stablecoin with risk tranches and a human-approved agent; written for a hackathon that ended in April 2026.
 - [AgentRadar](./agentradar/SPEC.md) — ERC-8004 agent credit and reputation.
 - [Mega-ETH liquid staking concept](./mega-eth-liquid-staking-startup.md) and [architecture](./mega-eth-staking-tech-architecture.md) — two notes for one staking concept.
 - [Automated Trading System](./automated-trading-system/) — cross-asset research and order management, including crypto and prediction markets.
@@ -210,6 +211,17 @@ DeFi protocol concept for ERC-8004 agent credit with Ethos vouching + reverse-Ke
 - [PRD](./yieldbasis-stablecoin-derivatives/PRD.md)
 - [Technical Spec](./yieldbasis-stablecoin-derivatives/SPEC.md)
 
+## AgenticUSG
+
+**Concept**: A stablecoin (`aUSG`) minted against yield-bearing collateral. An agent proposes moves between yield sources, a verified human approves the large ones, and senior, mezz and junior tranches trade yield against lock-up and first loss.
+
+**Status**: Idea only. The pack was written for ETHGlobal Cannes 2026, which ended April 5, 2026.
+
+**Documentation**:
+- [Overview](./agentic-usg-v2/README.md)
+- [PRD](./agentic-usg-v2/PRD.md)
+- [Technical Spec](./agentic-usg-v2/SPEC.md)
+
 ## SpecForge (Working Name): Collaborative Spec Workspace
 
 **Concept**: Multiplayer Markdown workspace for humans + AI agents with section-level patch proposals, merge controls, provenance, and a path from approved spec bundle to starter GitHub repo.
@@ -291,6 +303,17 @@ DeFi protocol concept for ERC-8004 agent credit with Ethos vouching + reverse-Ke
 - [PRD](./orbit-pilot/PRD.md)
 - [Technical Spec](./orbit-pilot/SPEC.md)
 - [Platform Matrix](./orbit-pilot/PLATFORM_MATRIX.md)
+
+---
+
+## Bug Tracking and Review Tools (VoiceBug)
+
+**Concept**: A comparison of bug capture, AI code review, error monitoring and demo tools, plus VoiceBug: describe a bug out loud and get an issue with a screenshot, logs and steps to reproduce.
+
+**Status**: Research from December 2025; some prices rechecked 2026-12-23. No code.
+
+**Documentation**:
+- [Overview](./bug-tracking-review-tools/README.md)
 
 ---
 
