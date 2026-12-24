@@ -11,12 +11,19 @@ source "$SCRIPT_DIR/../lib/symlink-sync.sh"
 
 SYNC_SCRIPT="$SCRIPT_DIR/sync-shared-skills.sh"
 
-if [[ -d "$GSTACK_DIR/.git" ]]; then
+# .git may be a directory or, for a worktree/submodule, a file.
+if [[ -e "$GSTACK_DIR/.git" ]]; then
   echo "updating gstack in $GSTACK_DIR"
   git -C "$GSTACK_DIR" pull --ff-only
 else
+  # Only an empty real directory may be replaced; anything else is kept for the user.
+  if [[ -d "$GSTACK_DIR" && ! -L "$GSTACK_DIR" && -z "$(ls -A "$GSTACK_DIR")" ]]; then
+    rmdir "$GSTACK_DIR"
+  elif [[ -e "$GSTACK_DIR" || -L "$GSTACK_DIR" ]]; then
+    echo "refusing to replace $GSTACK_DIR: it exists and is not a gstack git checkout; move it aside first" >&2
+    exit 1
+  fi
   echo "cloning gstack into $GSTACK_DIR"
-  rm -rf "$GSTACK_DIR"
   git clone "$GSTACK_REPO" "$GSTACK_DIR"
 fi
 
