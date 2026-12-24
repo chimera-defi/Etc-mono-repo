@@ -1,6 +1,9 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
+# The archive holds node config; create it private from the start, not chmod'd afterwards.
+umask 077
+
 SRC=${SRC:-/etc/monad}
 DEST_DIR=${DEST_DIR:-/var/backups/monad}
 STAMP=$(date -u +%Y%m%dT%H%M%SZ)

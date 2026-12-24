@@ -17,7 +17,7 @@ machine_scoped=0
 
 for input_path in "$@"; do
   abs_path="$(realpath -m "$input_path")"
-  if [[ "$abs_path" == "$REPO_ROOT"* ]]; then
+  if [[ "$abs_path" == "$REPO_ROOT" || "$abs_path" == "$REPO_ROOT"/* ]]; then
     ((repo_scoped+=1))
     echo "repo:    $input_path -> $abs_path"
   else

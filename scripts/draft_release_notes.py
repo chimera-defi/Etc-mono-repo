@@ -49,8 +49,15 @@ def run_git(args: Sequence[str]) -> str:
 
 
 def resolve_default_from_ref(to_ref: str) -> str | None:
+    base = to_ref
     try:
-        tag = run_git(["describe", "--tags", "--abbrev=0", to_ref]).strip()
+        # If to_ref is itself a tag, the previous release is the nearest tag before it.
+        run_git(["describe", "--tags", "--exact-match", to_ref])
+        base = f"{to_ref}^"
+    except RuntimeError:
+        pass
+    try:
+        tag = run_git(["describe", "--tags", "--abbrev=0", base]).strip()
     except RuntimeError:
         return None
     return tag or None
