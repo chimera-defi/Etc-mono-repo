@@ -25,28 +25,36 @@ log() { echo "[$(date -u +%Y-%m-%dT%H:%M:%SZ)] $*"; }
 
 # etime format: [[DD-]HH:]MM:SS
 # "stale" = contains a day component (DD-) or HH >= MAX_AGE_HOURS/... simplified: any day prefix
+# Whole hours of a ps etime value: [[DD-]HH:]MM:SS.
+etime_hours() {
+  local etime="$1" days=0 rest a b c
+  if [[ "$etime" == *-* ]]; then
+    days="${etime%%-*}"
+    rest="${etime#*-}"
+  else
+    rest="$etime"
+  fi
+  IFS=: read -r a b c <<< "$rest"
+  if [[ -n "$c" ]]; then
+    echo $(( 10#$days * 24 + 10#$a ))
+  else
+    echo $(( 10#$days * 24 ))
+  fi
+}
+
 is_stale() {
-  local etime="$1"
-  if echo "$etime" | grep -qE '^[0-9]+-'; then
-    # Has day component — always stale vs 24h threshold
-    return 0
-  fi
-  if [ "$MAX_AGE_HOURS" -lt 24 ]; then
-    # Also check HH:MM:SS format for sub-24h thresholds
-    local hours
-    hours=$(echo "$etime" | grep -oE '^[0-9]+(?=:)' || echo "0")
-    [ "${hours:-0}" -ge "$MAX_AGE_HOURS" ] && return 0
-  fi
-  return 1
+  local hours
+  hours="$(etime_hours "$1")"
+  (( hours >= MAX_AGE_HOURS ))
 }
 
 STALE_PIDS=$(ps -eo pid,etime,cmd 2>/dev/null \
   | awk '/codex.*app-server/ && !/awk/' \
   | while read -r pid etime cmd; do
-      if echo "$etime" | grep -qE '^[0-9]+-'; then
+      if is_stale "$etime"; then
         echo "$pid"
       fi
-    done)
+    done | xargs)
 
 if [ -z "$STALE_PIDS" ]; then
   log "No stale codex app-server processes (>${MAX_AGE_HOURS}h)"
